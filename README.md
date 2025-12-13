@@ -4,7 +4,6 @@
 
 ## 目录结构与功能
 
-****
 
 源代码位于`src/`:
 
@@ -17,7 +16,6 @@
 
 ## 运行依赖
 
-****
 
 建议环境：Ubuntu 22.04 + ROS 2 Humble。
 
@@ -28,7 +26,6 @@
 
 ## 构建与启动
 
-****
 
 1）构建
 
@@ -49,7 +46,6 @@ ros2 launch arm5dof_mtc mtc0.launch.py
 
 ## 主要节点与话题
 
-****
 
 - robot_state_publisher
   - 订阅：`/robot_description`
@@ -63,13 +59,11 @@ ros2 launch arm5dof_mtc mtc0.launch.py
 
 ## 参数与配置
 
-****
 
 
 
 ## 代码空间结构
 
-****
 
 master分支
 用于提交功能成熟，运行时终端不报错的代码
